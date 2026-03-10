@@ -1,7 +1,7 @@
   import 'dart:io';
 
   void main() {
-    print(" CALCULADORA");
+    print("Calculadora");
 
     double num1 = lerNumero("Digite o primeiro número: ");
     String operacao = lerOperacao();
@@ -20,10 +20,10 @@
     return stdin.readLineSync() ?? "";
   }
 
-  double somar(double a, double b) => a + b;
-  double subtrair(double a, double b) => a - b;
-  double multiplicar(double a, double b) => a * b;
-  double dividir(double a, double b) => a / b;
+    double somar(double a, double b) => a + b;
+    double subtrair(double a, double b) => a - b;
+    double multiplicar(double a, double b) => a * b;
+    double dividir(double a, double b) => a / b;
 
   void processarCalculo(double n1, String op, double n2) {
     switch (op) {
@@ -44,7 +44,6 @@
         }
         break;
       default:
-        print("Erro: Operação '$op' inválida.");
-        print("Dica: Use +, -, * ou /");
+    
     }
   }
